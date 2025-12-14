@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About — ClearLedger Consulting</title>
+
+  <!-- main stylesheet (relative path from pages/) -->
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- Font Awesome (CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- header (shared pattern) -->
+  <header id="site-header" class="site-header">
+    <div id="brand" class="brand">
+      <img id="logo" class="logo" src="../img/logo.png" alt="ClearLedger Consulting logo">
+      <div id="brand-text" class="brand-text">
+        <h1 class="company-title">ClearLedger Consulting</h1>
+        <p class="company-tagline">Accounting • Tax • Advisory</p>
+      </div>
+    </div>
+
+    <nav id="main-nav" class="navbar" aria-label="Main navigation">
+      <ul id="nav-links" class="nav-links">
+        <li><a href="../index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="about.html" class="active"><i class="fa-solid fa-users"></i> About</a></li>
+        <li><a href="services.html"><i class="fa-solid fa-briefcase"></i> Services</a></li>
+        <li><a href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+        <li><a href="blog.html"><i class="fa-solid fa-blog"></i> Blog</a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+      </ul>
+
+     <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open main menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+    </nav>
+  </header>
+
+  <!-- main content -->
+  <main id="main" class="main-content container">
+
+    <!-- intro / mission -->
+    <section id="company-intro" class="card section-intro">
+      <header class="section-header">
+        <h2 class="section-title"><i class="fa-solid fa-seedling"></i> Our Mission &amp; Vision</h2>
+      </header>
+
+      <div class="section-body">
+        <p class="lead">
+          ClearLedger Consulting provides practical, ethical accounting and tax advisory services to small and
+          growing businesses. Our mission is to simplify finance so entrepreneurs can focus on growth.
+        </p>
+
+        <div class="three-columns grid">
+          <article class="card box">
+            <h3><i class="fa-solid fa-lightbulb"></i> Vision</h3>
+            <p>To be the most trusted advisor for small businesses seeking clarity and confidence in their finances.</p>
+          </article>
+
+          <article class="card box">
+            <h3><i class="fa-solid fa-bullseye"></i> Mission</h3>
+            <p>Deliver tailored tax planning, transparent bookkeeping, and actionable advisory using secure, modern tools.</p>
+          </article>
+
+          <article class="card box">
+            <h3><i class="fa-solid fa-handshake"></i> Values</h3>
+            <ul class="values-list">
+              <li><i class="fa-solid fa-check"></i> Integrity</li>
+              <li><i class="fa-solid fa-check"></i> Clarity</li>
+              <li><i class="fa-solid fa-check"></i> Responsiveness</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- company timeline (table example) -->
+    <section id="company-history" class="card section-history">
+      <header class="section-header">
+        <h2 class="section-title"><i class="fa-solid fa-clock"></i> Our Story</h2>
+      </header>
+
+      <div class="section-body">
+        <p>
+          Founded by experienced accountants, ClearLedger evolved from a boutique tax practice into a full-service
+          consultancy serving startups, non-profits and small enterprises.
+        </p>
+
+        <div class="table-responsive">
+          <table id="timeline" class="timeline-table">
+            <thead>
+              <tr>
+                <th>Year</th>
+                <th>Milestone</th>
+                <th>Impact</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2015</td>
+                <td>ClearLedger founded</td>
+                <td>Local tax and bookkeeping services launched</td>
+              </tr>
+              <tr>
+                <td>2018</td>
+                <td>Introduced cloud bookkeeping</td>
+                <td>Reduced client close times by ~40%</td>
+              </tr>
+              <tr>
+                <td>2022</td>
+                <td>Expanded advisory services</td>
+                <td>Added CFO-level guidance for small businesses</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3">We're continually investing in tools and people to better serve clients.</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- team profiles -->
+    <section id="team" class="card section-team">
+      <header class="section-header">
+        <h2 class="section-title"><i class="fa-solid fa-user-tie"></i> Meet The Team</h2>
+      </header>
+
+      <div class="section-body team-grid">
+        <!-- profile 1 -->
+        <article class="profile-card" id="profile-amy">
+          <img class="profile-photo" src="../img/Accountant3.jpg" alt="Amy Rodriguez - Lead Tax Consultant">
+          <div class="profile-info">
+            <h3 class="profile-name">Amy Rodriguez</h3>
+            <p class="profile-role">Lead Tax Consultant</p>
+            <p class="profile-bio">
+              Amy has 12 years of experience specializing in corporate and personal tax planning. She helps clients
+              design tax strategies that reduce liability while remaining fully compliant.
+            </p>
+            <ul class="profile-skills">
+              <li><i class="fa-solid fa-award"></i> CPA</li>
+              <li><i class="fa-solid fa-briefcase"></i> Corporate taxes</li>
+              <li><i class="fa-solid fa-hand-holding-dollar"></i> Strategic planning</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- profile 2 -->
+        <article class="profile-card" id="profile-james">
+          <img class="profile-photo" src="../img/accountant1.jpg" alt="James Miller - Director of Advisory">
+          <div class="profile-info">
+            <h3 class="profile-name">James Miller</h3>
+            <p class="profile-role">Director of Advisory</p>
+            <p class="profile-bio">
+              James leads our advisory services, focusing on cashflow forecasting, budgeting, and small-business growth.
+              Prior to ClearLedger he worked in financial operations for fintech startups.
+            </p>
+            <ul class="profile-skills">
+              <li><i class="fa-solid fa-chart-line"></i> Forecasting</li>
+              <li><i class="fa-solid fa-code-branch"></i> Systems integrations</li>
+              <li><i class="fa-solid fa-user-shield"></i> Risk management</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- profile 3 -->
+        <article class="profile-card" id="profile-maya">
+          <img class="profile-photo" src="../img/Accountant2.jpg" alt="Maya Singh - Senior Accountant">
+          <div class="profile-info">
+            <h3 class="profile-name">Maya Singh</h3>
+            <p class="profile-role">Senior Accountant</p>
+            <p class="profile-bio">
+              Maya specializes in bookkeeping, payroll compliance, and month-end close processes. She focuses on accuracy
+              and efficient workflows.
+            </p>
+            <ul class="profile-skills">
+              <li><i class="fa-solid fa-receipt"></i> Bookkeeping</li>
+              <li><i class="fa-solid fa-user-clock"></i> Payroll</li>
+              <li><i class="fa-solid fa-shield"></i> Compliance</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- quick facts using definition list (dl/dt/dd) -->
+    <aside id="quick-facts" class="card aside-quickfacts">
+      <header class="section-header">
+        <h3 class="section-title"><i class="fa-solid fa-info-circle"></i> Quick Facts</h3>
+      </header>
+      <dl class="facts-list">
+        <dt>Headquarters</dt>
+        <dd>110 Barbican Road, Kingston, Jamaica </dd>
+
+        <dt>Clients served</dt>
+        <dd>Small businesses, e-commerce, non-profits</dd>
+
+        <dt>Hours</dt>
+        <dd>Mon–Fri, 9:00 AM – 5:00 PM (appointments available evenings)</dd>
+      </dl>
+
+      <p class="cta">
+        <a href="contact.html" class="btn-secondary"><i class="fa-solid fa-phone"></i> Request a Consultation</a>
+      </p>
+    </aside>
+
+  </main>
+
+  <!-- footer  -->
+  <footer id="site-footer" class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2025 ClearLedger Consulting. All rights reserved. | <a href="./Privacy.html">Privacy</a></p>
+      <p class="developer">Developed by Ricardo Warren</p>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+</body>
+</html>

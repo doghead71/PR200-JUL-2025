@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contacts</title>
+        <link rel="stylesheet" href="../css/style.css">
+    </head>
+
+    <body>
+        <header>
+            <div id="logo">
+            <img src="../img/logo.png" alt="logo">
+            </div>
+            <h1>Welcome to Jam Security</h1>
+        </header>
+        <nav>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">☰</label>
+
+            <ul>
+                <li><a class="current" href="#">Contacts</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
+                <li><a href="./faq.html">FAQ</a></li>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./about.html">About Us</a></li>
+            </ul>
+        </nav>
+         <section>
+            <h2>Contact Us</h2>
+
+            <div class="contact-info">
+                <p><strong>Phone:</strong> (876) 555-1111</p>
+                <p><strong>Email:</strong> <a href="mailto:info@jamsecurity.com">info@jamsecurity.com</a></p>
+                <p><strong>WhatsApp:</strong> <a href="https://wa.me/18765551111">Chat with us</a></p>
+                <p><strong>Address:</strong> 12 Vector Avenue, Kingston. Jamaica</p>
+            </div>
+
+            <form onsubmit="return validateForm();">
+            <fieldset>
+                <legend>Send us a Message</legend>
+                <label>Name: <input type="text" id="name" name="name"></label><br><br>
+                <label>Email: <input type="email" id="email" name="email"></label><br><br>
+                <label>Message:<br><textarea id="message" name="message" rows="10" cols="50"></textarea></label><br><br>
+                <button type="submit">Send</button>
+            </fieldset>
+            </form>
+        </section>
+
+    <footer>
+    <hr>
+    <p>&copy; 2025 Jam Security Services. All rights reserved.</p>
+    <p>Developed by Roshane Brown</p>
+  </footer>
+  <script src="../scripts/contacts.js"></script>
+    </body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Eagle Security Website</title>
+        <link rel="stylesheet" href="/css/styles.css">
+    </head>
+    <body>
+        <header>
+            <div id="logo">
+                <img src="/img/logo.jpg" alt="logo image">
+            </div>
+            <h2>Eagle Security</h2>
+            <nav>
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/pages/about.html">About</a></li>
+                    <li><a href="/pages/contact.html">Contact</a></li>
+                    <li><a href="/pages/gallery.html">Gallery</a></li>
+                    <li><a href="/pages/services.html">Services</a></li>
+                    <li><a class="current" href="#">Feedback</a></li>
+                </ul>
+            </nav>
+        </header>
+            <div class="feedback">
+                <h2>Give us your feedback</h2>
+                <br>Name<br><input type="text" id="name_input">
+                <br>Comment<br><input type="text" id="comment_input">
+                <br>Photo<br><input type="file" id="photo_input">
+                <button id="my-button" type="button" onclick="validateFeedback()"> submit</button>
+            </div>
+            
+            <div class="pastfeedback">
+                <h3>What Our Customers Think About Us</h3>
+                <div class="comment1">
+                    <div id="photo1">
+                        <img src="/img/headphotochinese.jpg" alt="photo1">
+                    </div>    
+                    <P>Jonn Chin: I feel protected with eagle watching my back </P>
+                </div>
+                <div class="comment2">
+                    <div id="photo2">
+                        <img src="/img/passportpotoafrican.jpg" alt="photo2">
+                    </div>
+                    <p>Simon Johnson: The customer services is excellent </p>
+                </div>
+                <div class="comment3">
+                    <div id="photo3">
+                        <img src="/img/femalpassport.jpg" alt="photo3">
+                    </div>
+                    <p>Simone Livingston: I live alone but feel totally secured knowing eagle protects me and my property </p>
+                </div>
+                <div class="comment4">
+                    <div id="photo4">
+                        <img src="/img/female2passport.jpg" alt="photo4">
+                    </div>
+                    <p>Jane Tomlinson: I chose Eagle to secure my business and never had a reason to regret my choice </p>
+                </div>
+            </div>
+
+        <footer>
+            Copyright & Privacy Reserved to: Eagle Secutity Limited<br>
+            Devoloped by:<a href="https://github.com/delgado-richard" target="_blank" rel="noopener noreferrer">Richard Delgado</a>
+        </footer>
+        <script src="/scripts/contact.js"></script>
+    </body>
+</html>

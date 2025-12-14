@@ -1,0 +1,707 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body.pages {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Optional: Center footer text */
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: transparent; /* or set a color if you want */
+}
+
+.center-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+div.landing_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+body {
+    margin: 0;
+    height: 87vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #FF3BAC, #00CFFF, hsl(107, 76%, 38%));
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    font-family: great vibes;
+    font-size: 50px;
+    color: #FF3BAC;
+    text-shadow: 3px 3px 3px #1b0c0c, 0 4px 16px #00CFFF;
+}
+
+h2.tagline {
+    font-family: birthstone bounce;
+    font-size: 1.8rem;
+    color: black;
+}
+
+div#logo {
+    max-width: 300px;
+    animation: fadeIn 2s ease-in-out;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    
+}
+
+#logo img:hover {
+    transform: scale(1.08) rotate(-0deg);
+    box-shadow: 0 0 40px 10px #FF3BAC;
+}
+
+div#logo_home {
+    position: absolute;
+    top: 20px;   /* adjust as needed */
+    left: 30px;  /* adjust as needed */
+    z-index: 2;
+    width: 120px; /* adjust size as needed */
+    height: auto;
+
+}
+
+div#logo_home img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+div#logo-pages {
+    position: absolute;
+    top: 20px;   /* adjust as needed */
+    left: 30px;  /* adjust as needed */
+    z-index: 2;
+    width: 120px; /* adjust size as needed */
+    height: auto;
+
+}
+
+div#logo-pages img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    background: #FF3BAC;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #6DFF45;
+    color: #111;
+    box-shadow: 0 0 15px #00CFFF;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.pages {
+    height: auto;
+    min-height: 100vh;
+}
+
+/* Make sure h1 is centered with the logo */
+.h1-home {
+    margin: 0;
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+    color: #FF3BAC;
+    text-shadow: 3px 3px 3px #1b0c0c, 0 4px 16px #00CFFF;
+}
+
+.h2-home {
+    font-family: birthstone bounce;
+    font-size: 1.2rem;
+    color: black;
+    display: block;
+    text-align: center;
+    justify-content: center;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.h1-pages {
+    text-align: center;
+    margin: 0;
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+    color: #FF3BAC;
+    text-shadow: 3px 3px 3px #1b0c0c, 0 4px 16px #00CFFF;
+}
+
+.h2-pages {
+    text-align: center;
+    margin: 0;
+    font-family: 'Birthstone Bounce', cursive;
+    font-size: 1.2rem;
+    color: black;
+    padding-bottom: 30px;
+}
+
+.h3-home {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.1rem;
+    color: black;
+    padding-left: 300px;
+    padding-right: 300px;
+    padding-top: 10px;
+}
+
+.h4-home {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1rem;
+    color: white;
+    font-size: xx-large;
+}
+
+.h3-about {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1rem;
+    color: white;
+    font-size: xx-large;
+}
+
+.h4-about {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1rem;
+    color: white;
+    font-size: xx-large;
+}
+
+.p-h3-about {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+    font-size: 1.1rem;
+    padding-left: 300px;
+    padding-right: 300px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+}
+
+.banner-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-height: 220px; /* or whatever fits your design */
+    object-fit: cover;
+}
+
+/* Center the header row at the top */
+header {
+    position: static; /* Remove absolute positioning */
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Center horizontally */
+    gap: 30px;
+    margin: 30px 0 0 0; /* Space above header */
+    width: 100%;
+    background: transparent;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Aligns h1 and h2 to the left */
+}
+
+.header-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* Center h1 and h2 horizontally */
+    justify-content: center;  /* Center vertically if needed */
+    margin-left: 0;
+    margin-right: 30px;
+    width: 100%;
+}
+
+body.pages {
+    display: block;
+    height: auto;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #FF3BAC, #00CFFF, hsl(107, 76%, 38%));
+    color: white;
+    text-align: center;
+}
+
+nav{
+    background-color: #FF3BAC;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    column-gap: 35px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    transition: background 3s;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    display: block;
+    padding: 8px 16px;
+    background: transparent;
+}
+
+nav a:hover {
+    background-color: hsl(107, 76%, 38%);
+    color: black;
+    border-radius: 4px;
+}
+
+nav a.current {
+    background-color: hsl(107, 76%, 38%);
+    color: black;
+    border-radius: 8px;
+}
+
+#menu-toggle {
+    position: absolute !important;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap;
+}
+
+.menu-icon {
+    display: none;
+}
+
+.cta-sign-up {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    justify-content: center;
+}
+
+/* Contact Form Side-by-Side Labels */
+.contact-form {
+    max-width: 400px;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form label {
+    font-weight: bold;
+    width: 100px;
+    margin-bottom: 0;
+    text-align: left;
+    display: flex;
+    align-items: center;
+}
+
+.contact-form .form-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: black;
+}
+
+.contact-form input,
+.contact-form textarea {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid hsl(107, 76%, 38%);
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    padding: 0.7rem;
+    background-color: #FF3BAC;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: background 0.2s;
+    width: fit-content; 
+    align-self: center;
+    margin-left: 98px; 
+}
+
+.contact-info ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+    align-items: center;
+    padding: 0;
+    margin: 1rem 0;
+}
+
+.contact-info li {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.h4-contact {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+    font-size: large;
+    padding-top: 80px;
+}
+
+.h3-contact {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2rem;
+    color: white;
+}
+
+.h3-photogallery {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.1rem;
+    color: white;
+    padding-left: 300px;
+    padding-right: 300px;
+    padding-top: 10px;
+    font-size: 2rem;
+}
+
+/* Photo Gallery Styles*/
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 8px;
+}
+
+.gallery-item {
+    background-color: #a5e0e7;
+    color: black;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 8px;
+    border-radius: 8px;
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, scale 0.3s ease;
+}
+
+.gallery-item:hover, .gallery-item:focus, .gallery-item:active {
+    background-color: cornflowerblue;
+    color: darkblue;
+    border-radius: 4px;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Photo Gallery Styles for Phone View*/
+
+@media screen and (max-width: 450px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    div.side-by-side {
+        padding: 10px;
+        column-gap: 10px;
+    }
+
+    .menu-icon {
+    display: inline-block;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 2rem;
+    line-height: 1;
+    padding: 10px 16px;
+    margin: 6px 10px;
+    border-radius: 8px;
+    color: darkblue;
+    background: transparent;
+    }
+
+    nav ul {
+        flex-direction: column;
+        row-gap: 15px;
+    }
+
+    h2,p {
+        padding: 10px;
+    }
+
+    #menu-toggle:not(:checked) ~ ul {
+        display: none;
+    }
+
+    #menu-toggle:checked ~ ul {
+        display: flex;
+    }
+}
+
+/* Services Styles */
+
+.services-section {
+    padding: 2rem 0;
+}
+
+.services-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.gif-block img {
+    width: 220px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    background: white;
+}
+
+.service-block {
+    flex: 1;
+    text-align: left;
+}
+
+.service-block h3 {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: underline;
+}
+
+.service-block p {
+    color: black;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.service-block ul {
+    color: black;
+    font-size: 1rem;
+    margin-bottom: 0;
+    padding-left: 1.2rem;
+    text-align: left;
+    list-style-type: disc;
+    align-items: flex-start;
+}
+
+.cta-row {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    justify-content: flex-start;
+}
+
+/* Services Styles for Phone View */
+
+@media (max-width: 900px) {
+    .service-row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .service-block {
+        text-align: center;
+    }
+    .gif-block img {
+        width: 120px;
+    }
+    .cta-row {
+        justify-content: center;
+    }
+}
+
+/* Reviews Styles */
+
+.reviews-section {
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.h3-reviews {
+    color: black;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.carousel-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.carousel {
+    position: relative;
+    width: 350px;
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.review-card {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    background: #e0f7fa;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    padding: 2rem 1.5rem 1.5rem 1.5rem;
+    min-height: 220px;
+    width: 100%;
+    transition: box-shadow 0.3s;
+}
+
+.review-card.active {
+    display: flex;
+}
+
+.client-img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.review-text {
+    font-size: 1.1rem;
+    color: #222;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.client-name {
+    font-weight: bold;
+    color: #FF3BAC;
+    font-size: 1rem;
+}
+
+.highlight {
+    color: #0097a7;
+}
+
+.carousel-btn {
+    background: #FF3BAC;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-btn:hover {
+    background: #0097a7;
+}
+
+/* Reviews Styles for Phone View */
+
+@media (max-width: 500px) {
+    .carousel {
+        width: 90vw;
+        min-height: 180px;
+    }
+    .review-card {
+        padding: 1rem;
+    }
+    .client-img {
+        width: 48px;
+        height: 48px;
+    }
+}
+
+/* Footer Spacing */
+
+.ul-about {
+    padding-bottom: 263px;
+}
+
+.footer-home {
+padding-top: 60px;
+}
+
+.footer-reviews {
+    padding-top: 182px;
+}

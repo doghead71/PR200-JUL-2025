@@ -1,0 +1,461 @@
+* {
+  /* Apply box-sizing to all elements */
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+      text-align: center;
+      padding: 40px 20px;
+      background: white;
+      color: white;
+      border-radius: 10px;
+    }
+
+h1 {
+    color: green; 
+    font-style:oblique;
+    text-shadow: #222 1px 1px 2px;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: lightgreen;
+}
+
+div#logo {
+    width: 100px;
+    height: 100px;
+}
+
+#logo img {
+    width: 100%;
+    height: auto;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    column-gap: 15px;
+}
+
+div#Photo {
+    width: 450px;
+    height: 450px;
+}
+
+#Photo img {
+    width: 100%;
+    height: auto;
+}
+div.side-by-side {
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    column-gap: 25px;
+}
+
+nav {
+    background-color: black;
+}
+nav ul {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-around;
+   list-style: none;
+   transition: background-color 0.3s ease;
+}
+
+nav a  {  
+    text-decoration: none;
+    color: yellow;
+    font-weight: bold;
+    display: block;
+    padding: 8px 16px;
+    background: transparent;
+}
+
+nav a:hover {
+    background-color: yellow;
+    color: green;
+    border-radius: 4px;
+}
+
+nav a.current{
+    background-color: green;
+    color: white;
+    border-radius: 8px;
+}
+
+#menu-toggle {
+    /* display: none; could be used but will not be accessible to screen readers etc. */
+    position: absolute !important;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+    clip : rect(1px, 1px, 1px, 1px);
+    white-space: nowrap;
+}
+
+.menu-icon {
+    display: none; /* hidden by default, shown in media query */
+}
+
+@media screen and (max-width: 450px) {
+    /* CSS rules here will only apply when the screen width is 450px or less */
+
+     header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    } 
+
+     div.side-by-side {
+        padding: 10px;
+    } 
+
+.menu-icon {
+    display: inline-block;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 2rem;
+    padding: 10px 16px;
+    margin: 6px 10px;
+    border-radius: 8px;
+    color: yellow;
+    background-color: transparent;
+    /* user-select: none; */
+}
+
+    nav ul {
+        flex-direction: column;
+        row-gap: 15px;
+    }
+
+    h2,p {
+        padding: 10px;
+    }
+
+    /*collapsed menu - hide the menu items */
+    #menu-toggle:not(:checked) ~ ul {
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease, opacity 0.3s ease;
+    }
+
+    #menu-toggle:checked ~ ul {
+      /* show the menu items */
+        display: flex;
+
+        max-height: 500px; /* Arbitrary large value */ 
+    }
+}
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+    }
+
+    .contact-section {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 40px;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .contact-info, .contact-form {
+      flex: 1;
+      min-width: 300px;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .contact-info h2, 
+    .contact-form h2 {
+      margin-bottom: 15px;
+      font-size: 1.5rem;
+      color: green;
+    }
+
+    .contact-info p {
+      margin-bottom: 10px;
+    }
+
+    .contact-form form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-form input, 
+    .contact-form textarea {
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 1rem;
+      width: 100%;
+    }
+
+    .contact-form button {
+      background: green;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: green;
+    }
+
+      header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .hero {
+      background: linear-gradient(to right, green, yellow);
+      color: #fff;
+      padding: 100px 50px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      /* Call-to-action button styles */
+      padding: 12px 25px;
+      background: #fff;
+      color: green;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .asymmetrical-layout {
+      /* Flexbox for layout */
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-start;
+    }
+
+    .asymmetrical-layout img {
+      width: 50%;
+      border-radius: 10px;
+      margin-right: 20px;
+    }
+
+    footer {
+      background: white;
+      color: black;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    /* Reviews page styles */
+    .reviews-container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .review-card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .review-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .review-header h3 {
+      margin: 0;
+      color: green;
+    }
+
+    .stars {
+      /* Star rating styles */
+      color: gold;
+      font-size: 1.1rem;
+    }
+
+    .review-text {
+      margin: 10px 0 0;
+      color: #333;
+    }
+
+    /* Review form */
+    .review-form {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      margin-top: 40px;
+    }
+
+    .review-form h2 {
+      margin-bottom: 15px;
+      color: green;
+    }
+
+    .review-form input,
+    .review-form textarea,
+    .review-form select {
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      width: 100%;
+      font-size: 1rem;
+    }
+
+    .review-form button {
+      background: green;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .review-form button:hover {
+      /* Slightly darker green on hover */
+      background: darkgreen;
+    }
+
+    /* FAQ Section Styling */
+.faq-section {
+  margin: 40px 0;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.faq-section h2 {
+  font-size: 1.8rem;
+  color: green;
+  margin-bottom: 20px;
+  border-bottom: 2px solid lightgreen;
+  padding-bottom: 10px;
+}
+
+.faq-item {
+  margin-bottom: 20px;
+}
+
+.faq-item h3 {
+  font-size: 1.2rem;
+  color: darkgreen;
+  margin-bottom: 8px;
+}
+
+.faq-item p {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+  color: #333;
+}
+
+/* hover effect for questions */
+.faq-item:hover {
+  background: #f9fff9;
+  border-radius: 6px;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+/* Services Section */
+.services-section {
+  margin: 40px 0;
+}
+
+.services-section h2 {
+  font-size: 2rem;
+  color: green;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.services-grid {
+  /* Responsive grid layout */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.service-card:hover {
+  /* Slight lift effect on hover */
+  transform: translateY(-5px);
+}
+
+.service-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  color: darkgreen;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: green;
+  font-size: 1.1rem;
+}

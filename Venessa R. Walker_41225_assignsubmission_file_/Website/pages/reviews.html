@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>House And Landscape</title>
+        <link rel="stylesheet" href="../css/Style.css">
+    </head>
+
+    <body>
+        <header aria-label="Site Header">
+            <div id="logo">
+                <img src="../image/L&amp;L Logo.jpg" alt="Logo">
+            </div>
+            <h1>Reviews</h1>
+        </header>
+    <nav>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">☰</label>
+
+            <ul>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="../pages/about.html">About</a></li>
+                <li><a href="../pages/contact_us.html">Contact Us</a></li>
+                <li><a class="current" href="#">Reviews</a></li>
+                <li><a href="../pages/products_services_pricing.html">Products/Services/Pricing</a></li>
+                <li><a href="../pages/frequently_asked_questions.html">Frequently Asked Questions</a></li>
+            </ul>
+        </nav>
+        <main class="reviews-container">
+    <!-- Reviews list -->
+    <div class="review-card">
+      <div class="review-header">
+        <h3>Maria R.</h3>
+        <div class="stars">★★★★★</div>
+      </div>
+      <p class="review-text">
+        Fantastic service! The housekeeping team left my home spotless, and they were very professional.
+      </p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-header">
+        <h3>John D.</h3>
+        <div class="stars">★★★★☆</div>
+      </div>
+      <p class="review-text">
+        Landscaping was done beautifully. The crew reshaped our garden beds and added fresh mulch — looks great!
+      </p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-header">
+        <h3>Sophia L.</h3>
+        <div class="stars">★★★★★</div>
+      </div>
+      <p class="review-text">
+        Both the cleaning and lawn service were excellent. Highly recommend House And Landscape for reliability!
+      </p>
+    </div>
+
+    <!-- Add Review Form -->
+    <div class="review-form">
+      <h2>Leave a Review</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <select required>
+          <option value="">Select Service</option>
+          <option value="housekeeping">Housekeeping</option>
+          <option value="landscaping">Landscaping</option>
+          <option value="both">Both</option>
+        </select>
+        <select required>
+          <option value="">Your Rating</option>
+          <option>★★★★★ - 5 Stars</option>
+          <option>★★★★☆ - 4 Stars</option>
+          <option>★★★☆☆ - 3 Stars</option>
+          <option>★★☆☆☆ - 2 Stars</option>
+          <option>★☆☆☆☆ - 1 Star</option>
+        </select>
+        <textarea placeholder="Write your review..." required></textarea>
+        <button type="submit">Submit Review</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; House And Landscape V.Walker All rights reserved.</p>
+  </footer>
+    </body>
+    </html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Eagle Security Website</title>
+        <link rel="stylesheet" href="/css/styles.css">
+    </head>
+    <body>
+        <header>
+            <div id="logo">
+                <img src="/img/logo.jpg" alt="logo image">
+            </div>
+            <h2>Eagle Security</h2>
+            <nav>
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/pages/about.html">About</a></li>
+                    <li><a class="current" href="#">Contact</a></li>
+                    <li><a href="/pages/gallery.html">Gallery</a></li>
+                    <li><a href="/pages/services.html">Services</a></li>
+                    <li><a href="/pages/feedback.html">Feedback</a></li>
+                </ul>
+        </nav>
+        </header>
+        <div id="contactimg">
+            <img src="/img/contactusimage.jpg" alt="contact image">
+        </div>
+        <div class="detailspage">
+            <div id="companyinfo">
+                <div class="smallheading">
+                    <div id="smalllogo">
+                        <img src="/img/logo.jpg" alt="">
+                    </div>
+                    <h2>Eagle Security</h2>
+                </div>
+                <hr>
+                <hr>
+                <div class="location">
+                    <div id="addressicon">
+                        <img src="/img/location icon.jpeg" alt="">
+                    </div>
+                    <p>10 South Ave, Kingston 10</p>
+                </div>
+                <div class="telephone">
+                    <div id="telephoneicon">
+                        <img src="/img/telephone icon.jpg" alt="telephoneimg">
+                    </div>
+                    <br>876-923856 / 876-923956
+                </div>
+                <hr>
+                <div class="email">
+                    <div id="emailicon">
+                        <img src="/img/email icon.jpg" alt="emailimg">
+                    </div>
+                    eaglesecurity@gmail.com
+                </div>
+                <div id="socialmedia">
+                    <img src="/img/socialmedia logo.jpg" alt="social media logo">
+                </div>
+                <hr><hr>
+                <br>Office hrs 9am-5pm call or visit to get started<br>
+            </div>
+            <div class="custinfo">
+                <h2>Registration Form</h2>
+                <br>First Name<br><input type="text" id="fname_input">
+                <br>Last Name<br><input type="text" id="lname_input">
+                <br>Address<br><input type="text" id="address_input">
+                <br>Phone Number<br><input type="tel" id="pnumber_input">
+                <br>Email<br> <input type="email" id="email_input"><hr>
+                <input type="password" id="password_input" value="password" placeholder="password"><hr>
+                <ul>
+                    <li>Personal<input type="checkbox" id="personal_input"></li>
+                    <li>Buisness<input type="checkbox" id="business_input"></li>
+                </ul>
+                <button id="my-button" type="button" onclick="validateForm()"> submit</button>
+            </div>
+            <div class="instructions">
+                <h2>Get Started</h2>
+                <ul>
+                    <li>Fill out the registration form and submit</li>
+                    <li>We will contact you to set an appoinment</li>
+                    <li>Contracts will be signed and fees paid at the meeting</li>
+                    <li>A representative will visit the location</li>
+                    <li>Service will commence upon your request</li>
+                </ul>
+            </div>
+            <div class="policy">
+                <h2>Policies</h2>
+                <ul>
+                    <li id="privacy" onclick="policy_popup()">Privacy Policy </li>
+                    <li id="cancellation" onclick="cancellation_popup()">Cancellation Policy</li>
+                    <li id="terms" onclick="terms_condition_popup()">Terms and Condition</li>
+                </ul>
+            </div>
+        </div>
+        <footer>
+            Copyright & Privacy Reserved to Eagle Secutity Limited<br>
+            Devoloped by:<a href="https://github.com/delgado-richard" target="_blank" rel="noopener noreferrer">Richard Delgado</a>
+        </footer>
+        <script src="/scripts/contact.js"></script>
+    </body>
+</html>

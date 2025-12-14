@@ -1,0 +1,506 @@
+
+body{
+    background-color: rgb(21, 1, 1);
+}
+
+div#logo{
+    padding-top: 0px;
+    border-top: 0px;
+    height: 70px;
+    width: 90px;
+}
+
+
+#logo img{
+    height: 100%;
+    width: 100%;
+    border: 0px;
+    fill: none;
+    background: transparent;
+}
+
+div#guard{
+    padding-top: 2.5px;
+    height: 600px;
+    width: auto;
+}
+
+
+
+#guard img{
+    height: 100%;
+    width: 100%;
+}
+
+
+
+
+#contactimg {
+    height: 700px;
+}
+
+
+#contactimg img{
+    height: 100%;
+    width: 100%;
+}
+
+div#surveillance{
+    height: 500px;
+}
+
+#surveillance img{
+    height: 100%;
+    width: 100%;
+}
+
+div#armedguard{
+
+    height: 500px;
+}
+
+#armedguard img{
+    height: 100%;
+    width: 100%;
+}
+
+.sidebyside{
+    display: flex;
+    flex-direction: row;
+    column-gap: 15px;
+    color: white;
+
+}
+
+.emonitor{
+    display: flex;
+    flex-direction:row;
+    column-gap: 15px;
+}
+
+#survinfo{
+    color: white;
+    width: 500px
+
+}    
+.armed{
+    display: flex;
+    flex-direction: row;
+    column-gap: 15px;
+    color: white;
+    padding-top: 20px;
+    justify-content: right;
+}
+
+#armedinfo{
+     color: white;
+    width: 500px;
+}
+
+div#caninepic{
+     height: 500px;
+}
+
+#caninepic img{
+    height: 100%;
+    width: 100%;
+}
+
+.canine{
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    column-gap: 15px;
+    color: white;
+}
+
+
+header{
+    display: flex;
+    flex-direction: row;
+    column-gap: 15px;
+    justify-content: left;
+    background-color: white;
+    color: rgb(11, 0, 0);
+}
+
+footer{
+    color: rgb(245, 245, 249);
+    font-size:x-small;
+    padding: 20px;
+    background-color: grey;
+    text-align: center;
+}
+
+nav {
+    justify-items: left;
+    background-color: white;
+
+}
+
+
+ul{
+    padding-top: 40px;
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+    list-style-type: none;
+    font-size: large;
+    background-color: white;
+    color: rgb(12, 12, 12);
+}
+
+ul :hover{
+    background-color: rgb(12, 8, 1);
+    color: white;
+}
+
+a{
+    color: rgb(17, 1, 1);
+}
+
+#mission{
+    width: 400px;    
+    display: block;
+    padding-right: 0px;
+    column-gap: 0px;
+    color: white;
+    font-size:large;
+}
+
+#about{
+    width: 400px;    
+    display: block;
+    padding-right: 0px;
+    column-gap: 0px;
+    color: white;
+    font-size:large;
+
+}
+
+h1{
+    padding-top: 20px;
+    padding-bottom: 0px;
+    border-bottom: 0px;
+    color:white;
+}
+
+div#smalllogo{
+    height: 50px;
+    width: 50px;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+    padding-left: 10px;
+}
+
+#smalllogo img{
+    height: 100%;
+    width: 100%;
+}
+
+.smallheading{
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+}
+
+div#addressicon{
+    height: 50px;
+    width: 50px;
+    padding-left: 0px;
+}
+
+#addressicon img{
+    height: 100%;
+    width: 100%;
+}
+
+.location{
+    display: flex;
+    flex-direction: row;
+    column-gap: 15px;
+}
+
+div#emailicon{
+    height: 35px;
+    width: 35px;
+    padding-left: 6px;
+}
+
+#emailicon img{
+    height: 100%;
+    width: 100%;
+}
+
+.email{
+    display: flex;
+    flex-direction: row;
+    column-gap: 27px; 
+}
+
+div#telephoneicon{
+    height: 30px;
+    width: 30px;
+    padding-top: 10px;
+    padding-left: 7px;
+}
+
+#telephoneicon img{
+    height: 100%;
+    width: 100%;
+
+}
+
+.telephone{
+    display: flex;
+    flex-direction: row;
+    column-gap: 27px;
+}
+
+div#socialmedia{
+    padding-top: 20px;
+    padding-left: 10px;
+    height: 35px;
+    width: 200px;
+}
+
+#socialmedia img{
+    height: 100%;
+    width: 100%;
+}
+.detailspage h1{
+    color: black;
+    margin-top: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    border-bottom: 0px;
+}
+.detailspage{
+    display: flex;
+    flex-direction: row;
+    column-gap: 0px;
+    background-color: white;
+}
+
+.instructions{
+    border-style: solid;
+    border-color: black;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.instructions ul{
+    padding-left: 0px;
+    list-style-type:square;
+    flex-direction: column;
+}
+
+#companyinfo{
+    display: flex;
+    flex-direction: column;
+    border-style: solid;
+    border-color: black;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.custinfo{
+    display:flex;
+    flex-direction: column;
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+    padding-left: 50px;
+    padding-right: 50px; 
+    padding-bottom: 10px;
+}
+.custinfo ul{
+    padding-top: 0px;
+    padding-left: 0px;
+}    
+
+.policy{
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+    padding-left: 50px;
+    padding-right: 50px; 
+}
+
+.policy ul{
+display:flex;
+    flex-direction: column;
+    padding-left: 0px;
+    user-select: text;
+    text-decoration: underline;
+    
+}
+
+.custinfo #my-button{
+    color: rgb(10, 10, 10);
+    box-shadow:2px 2px 2px gray ;
+    background-color: rgb(182, 177, 177);
+    width: 80px;
+    border-radius: 5px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap:15px;
+}
+
+.gallery-item{
+    background-color:lightgrey;
+    padding:8px;
+    border-radius: 8px;
+    text-align: center;
+    overflow:hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, scale 0.3s ease;
+}
+
+.gallery-item:hover, .gallery-item:focus, .gallery-item:active{
+    transform: scale(1.2);
+    box-shadow: 0 4px 8px rgb(113, 113, 113);
+    background-color: darkgray;
+}
+.gallery-item img{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.feedback{
+    background-color: white;
+    padding-left: 15px;
+}
+
+.pastfeedback{
+    color: black;
+    background-color: white;
+    padding-left: 15px;
+}
+
+div#photo1{
+    height: 90px;
+    width: 90px;
+}
+
+#photo1 img{
+    height: 100%;
+    width: 100%;
+}
+
+div#photo2{
+    height: 90px;
+    width: 90px;
+}
+
+#photo2 img{
+    height: 100%;
+    width: 100%;
+}
+
+div#photo3{
+    height: 90px;
+    width: 90px;
+}
+
+#photo3 img{
+    height: 100%;
+    width: 100%;
+}
+div#photo4{
+    height: 90px;
+    width: 90px;
+}
+
+#photo4 img{
+    height: 100%;
+    width: 100%;
+}
+
+
+
+.comment1{
+    column-gap: 15px;
+    display: flex;
+}
+
+.comment2{
+    column-gap: 15px;
+    display: flex;
+}
+
+.comment3{
+    column-gap: 15px;
+    display: flex;
+}
+
+.comment4{
+    column-gap: 15px;
+    display: flex;
+}
+
+#comment_input{
+    display: inline-block;
+    text-wrap: wrap;  
+    width: 170px;
+    height: 20px;
+}
+.feedback #my-button{
+    color: rgb(10, 10, 10);
+    box-shadow:2px 2px 2px gray ;
+    background-color: rgb(182, 177, 177);
+    width: 80px;
+    border-radius: 5px;
+}
+
+.menu-icon {
+    display: none;
+}
+
+#menu-toggle {
+    position: absolute;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap;
+    color: rgb(18, 17, 17);
+}
+
+@media screen and (max-width:450px){
+ 
+    #menu-toggle:not(:checked)~ul{
+    display: none;
+ }
+    
+.menu-icon {
+        display: inline-block;
+        cursor: pointer;
+        font-weight: 400;
+        color: rgb(7, 7, 7);
+        background: transparent;
+    }
+
+ul{
+    padding-top: 0px;
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+    list-style-type: none;
+    font-size: smaller;
+    background-color: white;
+
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+    background-color: white;
+    color: rgb(11, 0, 0);
+}
+
+
+}
